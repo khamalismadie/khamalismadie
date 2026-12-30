@@ -38,7 +38,7 @@ I'm a JavaScript-focused full-stack developer who enjoys turning ideas into prac
 
 **How I work:** clear architecture · secure defaults · validated behavior · iterative delivery.
 
-Looking to work with international product teams? See my [Global Client Growth Plan](docs/GLOBAL-CLIENT-GROWTH-PLAN.md) for service focus, collaboration approach, and portfolio strategy.
+Looking to work with international product teams? See my [Global Client Growth Plan](docs/GLOBAL-CLIENT-GROWTH-PLAN.md) for service focus, collaboration approach, and portfolio strategy. For concise, evidence-led project write-ups, see [Selected Project Case Studies](docs/SELECTED-PROJECT-CASE-STUDIES.md).
 
 ## 🚀 Featured Projects
 
