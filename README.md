@@ -52,11 +52,6 @@ A developer tool that analyzes React repositories and visualizes component depen
 **Focus:** code analysis · dependency visualization · developer experience  
 **Stack:** Next.js · D3.js · FastAPI · Python · TypeScript
 
-### [Tiny Planet Factory](https://github.com/khamalismadie/tiny-planet-factory) — Procedural 3D experience
-A browser-based planet-building and ecosystem simulation project exploring procedural generation, deterministic simulation, and performance-aware rendering.
-
-**Focus:** interactive 3D · simulation systems · automated QA  
-**Stack:** JavaScript · Three.js · Browser APIs
 
 ## Technical toolkit
 
