@@ -117,11 +117,6 @@ Three.js · Browser Games · Progressive Web Apps
 ## GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=khamalismadie&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub activity statistics" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khamalismadie&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages" height="165" />
-</div>
-
-<div align="center">
   <img src="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake.svg" alt="GitHub contribution activity" width="100%" />
 </div>
 
