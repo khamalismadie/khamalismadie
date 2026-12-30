@@ -38,7 +38,7 @@ I'm a JavaScript-focused full-stack developer who enjoys turning ideas into prac
 
 **How I work:** clear architecture · secure defaults · validated behavior · iterative delivery.
 
-Looking to work with international product teams? See my [Global Client Growth Plan](docs/GLOBAL-CLIENT-GROWTH-PLAN.md) for service focus, collaboration approach, and portfolio strategy. For concise, evidence-led project write-ups, see [Selected Project Case Studies](docs/SELECTED-PROJECT-CASE-STUDIES.md).
+Looking to work with international product teams? See my [Global Client Growth Plan](docs/GLOBAL-CLIENT-GROWTH-PLAN.md) for service focus, collaboration approach, and portfolio strategy. For concise, evidence-led project write-ups, see [Selected Project Case Studies](docs/SELECTED-PROJECT-CASE-STUDIES.md). The [Portfolio Visual & Evidence Capture Plan](docs/PORTFOLIO-VISUAL-EVIDENCE-CAPTURE-PLAN.md) defines the screenshots, demo flows, and validation evidence to prepare.
 
 ## 🚀 Featured Projects
 
