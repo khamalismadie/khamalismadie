@@ -38,6 +38,8 @@ I'm a JavaScript-focused full-stack developer who enjoys turning ideas into prac
 
 **How I work:** clear architecture · secure defaults · validated behavior · iterative delivery.
 
+For a deeper account of my work principles, discipline, experience, and project evidence, read **[Work Ethic & Professional Experience](docs/WORK-ETHIC-AND-EXPERIENCE.md)**.
+
 ## 🚀 Featured Projects
 
 ### 🛍️ [Lakuin](https://lakuin.my.id)
