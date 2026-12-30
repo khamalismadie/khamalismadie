@@ -1,108 +1,87 @@
 <!--
   Ismadie — GitHub profile README
-  Keep this profile concise, factual, accessible, and easy to maintain.
+  Client-facing homepage: concise, evidence-led, and easy to scan.
 -->
 
 <div align="center">
-  <img src="ismadie-banner.png" alt="Ismadie — Full-Stack Engineer and AI Product Builder" width="100%" />
+  <img src="ismadie-banner.png" alt="Ismadie — Full-Stack Developer" width="100%" />
 
   <h1>Hi, I'm Ismadie 👋</h1>
-  <h3>Full-Stack Engineer · AI Product Builder</h3>
+  <h3>Full-Stack Developer · SaaS & Web Products</h3>
 
-  <p>I design and build useful web products, SaaS platforms, developer tools, and AI-powered experiences.</p>
+  <p>I build and improve web products with Next.js, React, and TypeScript — combining practical UX thinking with hands-on engineering.</p>
 
   <p>
     <a href="https://lakuin.my.id">🌐 Portfolio</a> ·
-    <a href="https://upwork.com/freelancers/ismadie">💼 Upwork</a> ·
+    <a href="https://upwork.com/freelancers/ismadie">💼 Hire me on Upwork</a> ·
     <a href="mailto:ismadiepro@gmail.com">✉️ Email</a>
   </p>
 
   <p>
-    <img src="https://img.shields.io/badge/Open_to-Remote_%26_Freelance-16A34A?style=flat-square" alt="Open to remote and freelance opportunities" />
-    <img src="https://img.shields.io/badge/Based_in-Indonesia-64748B?style=flat-square" alt="Based in Indonesia" />
+    <img src="https://img.shields.io/badge-Available_for-Remote_%26_Freelance-16A34A?style=flat-square" alt="Available for remote and freelance work" />
+    <img src="https://img.shields.io/badge-Based_in-Indonesia-64748B?style=flat-square" alt="Based in Indonesia" />
   </p>
 </div>
 
 ---
 
-## 👨‍💻 About
+## What I can help with
 
-I'm a JavaScript-focused full-stack developer who enjoys turning ideas into practical digital products — from product thinking and architecture to implementation and iteration.
+- **SaaS & web app development** — build product features, dashboards, and database-backed workflows.
+- **Frontend & UX implementation** — turn user flows and designs into responsive, usable interfaces.
+- **Debugging & product improvements** — investigate issues, fix root causes, and verify important user paths.
+- **AI integrations** — connect LLM capabilities to practical product workflows.
 
-| Focus | What I build |
-|:--|:--|
-| 🧩 **Product engineering** | Web applications, SaaS, dashboards, and developer tools |
-| 🤖 **AI development** | LLM integrations, AI-assisted features, and prompt workflows |
-| 🔐 **Platform foundations** | Authentication, billing, payments, data, and security |
-| 🎮 **Interactive experiences** | Browser-based 3D, games, and installable PWAs |
+## Selected work
 
-**How I work:** clear architecture · secure defaults · validated behavior · iterative delivery.
+### [Lakuin](https://lakuin.my.id) — Product discovery platform
+A platform for Indonesian makers to publish digital products and for people to discover, save, and explore them.
 
-For a deeper account of my work principles, discipline, experience, and project evidence, read **[Work Ethic & Professional Experience](docs/WORK-ETHIC-AND-EXPERIENCE.md)**.
+**Focus:** product engineering · discovery experience · maker profiles  
+**Stack:** Next.js · React · TypeScript · Supabase · PostgreSQL
 
-Looking to work with international product teams? See my [Global Client Growth Plan](docs/GLOBAL-CLIENT-GROWTH-PLAN.md) for service focus, collaboration approach, and portfolio strategy. For concise, evidence-led project write-ups, see [Selected Project Case Studies](docs/SELECTED-PROJECT-CASE-STUDIES.md). The [Portfolio Visual & Evidence Capture Plan](docs/PORTFOLIO-VISUAL-EVIDENCE-CAPTURE-PLAN.md) defines the screenshots, demo flows, and validation evidence to prepare.
+### [Ideabank](https://github.com/khamalismadie/ideabank) — Visual idea workspace
+An interactive mindmap workspace for capturing ideas, connecting concepts, and developing them with optional AI assistance.
 
-## 🚀 Featured Projects
+**Focus:** interactive product workflows · graph UI · data modeling  
+**Stack:** Next.js · React Flow · TypeScript · Prisma · PostgreSQL
 
-### 🛍️ [Lakuin](https://lakuin.my.id)
-A product discovery platform for Indonesian makers and people exploring digital products. Includes product submissions, discovery feeds, maker profiles, collections, and community features.
+### [Component Atlas](https://github.com/khamalismadie/Component-atlas) — React codebase explorer
+A developer tool that analyzes React repositories and visualizes component dependencies.
 
-<sub>**Built with:** Next.js · TypeScript · React · Supabase · PostgreSQL</sub>
+**Focus:** code analysis · dependency visualization · developer experience  
+**Stack:** Next.js · D3.js · FastAPI · Python · TypeScript
 
-### 🧠 [Ideabank](https://github.com/khamalismadie/ideabank)
-A visual idea workspace that helps people capture, connect, and develop concepts through interactive mindmaps and optional AI assistance.
+### [Tiny Planet Factory](https://github.com/khamalismadie/tiny-planet-factory) — Procedural 3D experience
+A browser-based planet-building and ecosystem simulation project exploring procedural generation, deterministic simulation, and performance-aware rendering.
 
-<sub>**Built with:** Next.js · React Flow · TypeScript · Prisma · PostgreSQL</sub>
+**Focus:** interactive 3D · simulation systems · automated QA  
+**Stack:** JavaScript · Three.js · Browser APIs
 
-### 🧭 [Component Atlas](https://github.com/khamalismadie/Component-atlas)
-A codebase exploration tool that scans React repositories and visualizes component dependencies. Re-render heatmaps, bundle analysis, and AI recommendations are marked as upcoming in the project documentation.
+## Technical toolkit
 
-<sub>**Built with:** Next.js · D3.js · FastAPI · Python · TypeScript</sub>
+| Frontend | Backend & data | Other |
+|:--|:--|:--|
+| React · Next.js · TypeScript · JavaScript · Tailwind CSS | Node.js · FastAPI · REST APIs · PostgreSQL · Supabase · Prisma | OpenAI API · Git · Docker · Cloudflare · Three.js |
 
-## ✨ More Projects
+## How I work
 
-| Project | Description |
-|:--|:--|
-| 🎮 [MrMoody](https://mrmoody.vercel.app/) | 3D browser platformer with 10 worlds, 80 levels, weather systems, and PWA support. |
-| ✍️ [Copyku AI](https://clawhub.ai/khamalismadie/skills/copyku) | Indonesian-language AI copywriting skill for marketing content. |
-| 🧰 [PromptKit](https://clawhub.ai/khamalismadie/skills/promptkit) | Structured prompting skill using a library of prompting frameworks. |
+I clarify the goal and constraints first, break work into reviewable steps, and validate the important paths before calling a task complete. I value maintainable code, clear communication, and honest progress updates.
 
-## 🧩 Engineering Toolkit
+---
 
-| Area | Tools |
-|:--|:--|
-| 💻 **Languages** | JavaScript · TypeScript · SQL · Python |
-| 🎨 **Frontend** | React · Next.js · Tailwind CSS |
-| ⚙️ **Backend & APIs** | Node.js · FastAPI · REST APIs |
-| 🗄️ **Data** | PostgreSQL · Supabase · Prisma |
-| 🤖 **AI** | OpenAI API · LLM integrations · Prompt engineering |
-| ☁️ **Infrastructure** | Git · Docker · Cloudflare · Vercel |
-| 🕹️ **3D & Games** | Three.js · Browser games · PWA |
+## Let's work together
 
-## 🔭 Currently Exploring
+Open to remote freelance projects and product engineering collaborations.
 
-- Reliable AI-powered product experiences and practical LLM integrations.
-- Secure, maintainable SaaS architecture and platform infrastructure.
-- Interactive 3D experiences and browser-based game development.
-- Developer tools that make complex codebases easier to understand.
-
-## 📈 GitHub Activity
+<p align="center">
+  <a href="https://upwork.com/freelancers/ismadie"><strong>Hire me on Upwork</strong></a>
+  &nbsp;·&nbsp;
+  <a href="https://lakuin.my.id"><strong>View portfolio</strong></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:ismadiepro@gmail.com"><strong>Contact me</strong></a>
+</p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake.svg" alt="GitHub contribution activity" width="100%" />
-</div>
-
-## 🤝 Let's Connect
-
-Open to thoughtful collaborations, freelance projects, and remote product engineering opportunities.
-
-| Channel | Contact |
-|:--|:--|
-| 🌐 **Portfolio** | [lakuin.my.id](https://lakuin.my.id) |
-| 💼 **Upwork** | [upwork.com/freelancers/ismadie](https://upwork.com/freelancers/ismadie) |
-| ✉️ **Email** | [ismadiepro@gmail.com](mailto:ismadiepro@gmail.com) |
-| 🐙 **GitHub** | [@khamalismadie](https://github.com/khamalismadie) |
-
-<div align="center">
-  <sub>Thanks for visiting — always learning, building, and shipping. ✨</sub>
+  <sub>Thanks for stopping by.</sub>
 </div>
