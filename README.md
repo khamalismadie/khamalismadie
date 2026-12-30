@@ -75,7 +75,7 @@ A selection of products and tools I've built or worked on. Visit each project fo
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://clawhub.ai/khamalismadie/copyku">Copyku AI</a></h3>
+      <h3><a href="https://clawhub.ai/khamalismadie/skills/copyku">Copyku AI</a></h3>
       <p>An Indonesian-language AI copywriting assistant for creating persuasive, conversion-oriented marketing content.</p>
       <p><sub>OpenAI API · Prompt Engineering · AI Applications</sub></p>
     </td>
