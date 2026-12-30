@@ -53,6 +53,11 @@ A developer tool that analyzes React repositories and visualizes component depen
 **Stack:** Next.js · D3.js · FastAPI · Python · TypeScript
 
 
+### [Tiny Planet Factory](https://tinyplanetfactory.netlify.app/) — Procedural 3D experience
+A browser-based planet-building and ecosystem simulation exploring procedural generation and interactive 3D systems.
+
+**Focus:** procedural generation · interactive 3D · simulation systems
+
 ## Technical toolkit
 
 | Frontend | Backend & data | Other |
