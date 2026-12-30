@@ -1,327 +1,139 @@
+<!--
+  Ismadie — GitHub profile README
+  Keep claims factual, links maintained, and project descriptions outcome-focused.
+-->
+
 <div align="center">
+  <img src="ismadie-banner.png" alt="Ismadie — Full-Stack Engineer and AI Product Builder" width="100%" />
 
-# 👋 Hi, I'm Ismadie
+  <h1>Hi, I'm Ismadie 👋</h1>
+  <h3>Full-Stack Engineer · AI Product Builder</h3>
 
-## Full-Stack JavaScript Developer | Next.js · React · Node.js · AI Applications
+  <p>
+    I build production-minded web products, SaaS platforms, and AI-powered tools —
+    from product idea and architecture to implementation and delivery.
+  </p>
 
-I build web apps, SaaS products, and AI tools for startups and businesses. Clean code, scalability, and business impact come first.
+  <p>
+    <a href="https://lakuin.my.id">Portfolio</a> ·
+    <a href="https://upwork.com/freelancers/ismadie">Upwork</a> ·
+    <a href="mailto:ismadiepro@gmail.com">Email</a>
+  </p>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-lakuin.my.id-9333EA?style=for-the-badge&logo=vercel&logoColor=white)](https://lakuin.my.id)
-[![Upwork](https://img.shields.io/badge/Upwork-Hire%20Me-14A800?style=for-the-badge&logo=upwork&logoColor=white)](https://upwork.com/freelancers/ismadie)
-[![GitHub](https://img.shields.io/badge/GitHub-khamalismadie-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khamalismadie)
-
+  <p>
+    <img src="https://img.shields.io/badge/Available_for-Remote_%26_Freelance-16A34A?style=flat-square" alt="Available for remote and freelance opportunities" />
+    <img src="https://img.shields.io/badge/Location-Indonesia-64748B?style=flat-square" alt="Based in Indonesia" />
+  </p>
 </div>
 
-> [!TIP]
-> **🟢 Available for freelance, full-time, and remote work.**
-> I help startups and product teams ship production SaaS, web apps, and AI integrations with Next.js, React, and Node.js. Send me your scope and deadline, I'll tell you what is realistic. [Email me](mailto:ismadiepro@gmail.com) or [message me on Upwork](https://upwork.com/freelancers/ismadie).
-
 ---
 
-## 🧑‍💻 About Me
+## About
 
-```
-const ismadie: Developer = {
-  name: "Ismadie",
-  role: "Full-Stack JavaScript Developer",
-  location: "🌍 Indonesia • Open to Remote Opportunities",
+I'm a full-stack JavaScript developer focused on building useful, maintainable digital products. I enjoy working across the product lifecycle: understanding a problem, shaping the solution, building the system, and improving it with real-world feedback.
 
-  currentFocus: [
-    "🤖 Building AI-powered SaaS applications",
-    "⚡ Shipping fast, production-ready Next.js apps",
-    "☁️ Architecting scalable full-stack systems",
-    "✍️ Building AI content & copywriting tools for the Indonesian market"
-  ],
+**What I work on**
+- Full-stack web applications and SaaS products
+- AI-powered applications, LLM integrations, and workflow automation
+- Authentication, subscriptions, payments, dashboards, and product infrastructure
+- Interactive browser experiences and games
 
-  languages: {
-    expert: ["JavaScript", "TypeScript"],
-    proficient: ["Node.js", "SQL"]
-  },
+**How I approach engineering**
+- Keep architecture understandable and maintainable.
+- Prioritize security, reliability, and user experience.
+- Validate important behavior instead of relying on assumptions.
+- Ship iteratively and document meaningful technical decisions.
 
-  expertise: {
-    frontend: ["React", "Next.js", "Tailwind CSS"],
-    backend: ["Express.js", "REST APIs"],
-    database: {
-      sql: ["PostgreSQL"],
-      noSql: ["MongoDB"]
-    },
-    aiMl: ["OpenAI API", "Prompt Engineering", "AI Workflow Automation"],
-    devOps: ["Docker", "Vercel", "Git"]
-  },
+## Selected Projects
 
-  openTo: ["Full-Time Roles", "Freelance Projects", "Long-Term Collaborations"]
-};
-
-// My approach to development
-const codePhilosophy = () => {
-  return {
-    design: "Simple, scalable, and maintainable",
-    code: "Clean, tested, and documented",
-    deploy: "Fast, secure, and business-focused",
-    mindset: "Always learning, always shipping"
-  };
-};
-```
-
-I'm a full-stack developer who ships production software, from fintech platforms to AI products. Currently **open to full-time, contract, and freelance opportunities**.
-
-- 🌍 Based in Indonesia · Open to Remote
-- 💼 Available for full-time roles & freelance projects
-- 📚 Currently pursuing a BSc in IT (International Open University)
-
----
-
-## 🚀 Featured Projects
-
+A selection of products and tools I've built or worked on. Visit each project for its current implementation and status.
 
 <table>
-<tr>
-<td>
-
-### 💡 [Ideabank](https://github.com/khamalismadie/ideabank)
-
-Mindmap-powered idea management system with AI assistance. Open source project for capturing, connecting, and developing ideas visually.
-
-**Built for:** Founders and makers who lose ideas across notes: an open-source mindmap workspace with AI assistance, still maintained in 2026.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" width="67" height="20" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" width="59" height="20" />
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" width="91" height="20" />
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" width="87" height="20" />
-
-</td>
-<td>
-
-### ✍️ [Copyku AI](https://clawhub.ai/khamalismadie/copyku)
-
-Indonesian AI copywriting assistant that generates persuasive, conversion-focused marketing content.
-
-**Built for:** Indonesian marketers who need copy fast: a live AI assistant focused on conversion-oriented text.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" width="73" height="20" />
-<img src="https://img.shields.io/badge/Prompt_Engineering-FF6B6B?style=flat-square" alt="Prompt engineering" width="119" height="20" />
-
-</td>
-<td>
-
-### 🧪 [Lakuin](https://lakuin.my.id)
-
-Product experimentation platform turning ideas into practical digital solutions. Also serves as my live portfolio.
-
-**Built for:** Teams testing ideas before committing budget: a live experimentation platform that doubles as my portfolio.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" alt="Next.js" width="67" height="20" />
-<img src="https://img.shields.io/badge/Full--Stack_JS-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="Full-stack JavaScript" width="99" height="20" />
-
-</td>
-</tr>
-<tr>
-<td>
-
-### 🗺️ [Component Atlas](https://github.com/khamalismadie/Component-atlas)
-
-Interactive visual map for React codebases: dependency graphs, re-render heatmaps, bundle size analysis.
-
-**Built for:** React developers chasing re-render and bundle problems: an open-source visual map of dependencies, re-render heatmaps, and bundle size.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" width="87" height="20" />
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" width="59" height="20" />
-
-</td>
-<td>
-
-### ⚡ [PromptKit](https://clawhub.ai/khamalismadie/skills/promptkit)
-
-Auto-selects and applies prompting frameworks from 56 options for structured AI prompts. Multi-language support.
-
-**Built for:** Teams using AI prompts inconsistently: a live tool that auto-selects from 56 prompting frameworks, with multi-language support.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/Prompt_Engineering-FF6B6B?style=flat-square" alt="Prompt engineering" width="119" height="20" />
-<img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" width="73" height="20" />
-
-</td>
-<td>
-
-### 🎮 [MrMoody](https://mrmoody.vercel.app/)
-
-Browser 3D platformer built with Three.js, with 80 seeded levels across 4 acts, 10 worlds, and 4 weather modes. Includes endless runs, daily challenges, 50 collectible characters, and a tools shop. Drag to move, tap to jump. Installs as a PWA.
-
-**Built for:** Players who want a game that runs anywhere: an installable PWA with 80 seeded levels across 4 acts, live on Vercel.
-
-**Stack:**
-<br>
-<img src="https://img.shields.io/badge/Three.js-000000?style=flat-square" alt="Three.js" width="55" height="20" />
-<img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel" width="63" height="20" />
-
-</td>
-</tr>
-</table>
----
-
-## 💡 Development Roadmap
-
-```mermaid
-graph TB
-    A[🎯 2026 Focus Areas] --> B[🤖 AI & SaaS]
-    A --> C[🌐 Web Development]
-    A --> D[✍️ AI Content Tools]
-    A --> E[🔗 Open Source]
-    A --> F[🎮 Games & Interactive]
-
-    B --> B1[AI Workflow Automation]
-    B --> B2[LLM Integrations]
-
-    C --> C1[Next.js Production Apps]
-    C --> C2[Fintech & Wallet Platforms]
-
-    D --> D1[AI Copywriting Products]
-    D --> D2[PromptKit - AI Prompts]
-
-    E --> E1[Ideabank - Mindmap Ideas]
-    E --> E2[Component Atlas - React DevTools]
-    E --> E3[Community Contributions]
-
-    F --> F1[Browser games & PWA]
-    F --> F2[Android & iOS games]
-    F --> F3[3D worlds with Three.js]
-
-    style A fill:#9333EA,stroke:#7C3AED,color:#fff
-    style B fill:#FF6B6B,stroke:#E63946,color:#fff
-    style C fill:#4ECDC4,stroke:#35A29F,color:#fff
-    style D fill:#FFD93D,stroke:#F4C430,color:#000
-    style E fill:#10B981,stroke:#059669,color:#fff
-    style F fill:#FF9F1C,stroke:#F4A261,color:#fff
-```
-
----
-<div align="center">
-## 🛠 Tech Stack
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,tailwind,threejs,nodejs,express,postgres,mongodb,rust,git,vercel,docker&perline=7" alt="React, Next.js, JavaScript, TypeScript, Tailwind CSS, Three.js, Node.js, Express, PostgreSQL, MongoDB, Rust, Git, Vercel and Docker logos" width="386" height="104" />
-
-<img src="https://api.iconify.design/simple-icons/openai.svg?color=%23412991" alt="OpenAI logo" width="48" height="48" />
-
-</div>
----
-
-## 💼 What I Can Build
-
-<table>
-<tr>
-<td>
-
-**SaaS Applications**
-
-- Authentication systems
-- Subscription & billing
-- Admin dashboards
-- Multi-tenant platforms
-
-</td>
-<td>
-
-**Web Applications**
-
-- React & Next.js apps
-- API integrations
-- Internal business tools
-- Performance optimization
-
-</td>
-<td>
-
-**AI Solutions**
-
-- OpenAI/LLM integrations
-- AI assistants & chatbots
-- Content generation tools
-- Workflow automation
-
-</td>
-<td>
-
-**Games & Interactive**
-
-- Browser games & PWA
-- Android & iOS games
-- 3D worlds with Three.js
-- Leaderboards & daily runs
-
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://lakuin.my.id">Lakuin</a></h3>
+      <p>A product experimentation platform for discovering and sharing digital products. It also serves as my live product and portfolio project.</p>
+      <p><sub>Next.js · TypeScript · Supabase · Product Engineering</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khamalismadie/ideabank">Ideabank</a></h3>
+      <p>An open-source, mindmap-powered idea workspace designed to help people capture, connect, and develop ideas with AI assistance.</p>
+      <p><sub>Next.js · React · TypeScript · PostgreSQL</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/khamalismadie/Component-atlas">Component Atlas</a></h3>
+      <p>An interactive way to explore React codebases, including component relationships, re-render hotspots, and bundle-size insights.</p>
+      <p><sub>React · TypeScript · Developer Tools</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://mrmoody.vercel.app/">MrMoody</a></h3>
+      <p>A browser-based 3D platform game with seeded levels, multiple worlds, weather modes, collectibles, and installable PWA support.</p>
+      <p><sub>Three.js · JavaScript · PWA · Game Development</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://clawhub.ai/khamalismadie/copyku">Copyku AI</a></h3>
+      <p>An Indonesian-language AI copywriting assistant for creating persuasive, conversion-oriented marketing content.</p>
+      <p><sub>OpenAI API · Prompt Engineering · AI Applications</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://clawhub.ai/khamalismadie/skills/promptkit">PromptKit</a></h3>
+      <p>A prompting skill that selects and applies structured frameworks to help produce clearer, more consistent AI prompts.</p>
+      <p><sub>Prompt Engineering · AI Workflows · Multilingual</sub></p>
+    </td>
+  </tr>
 </table>
 
----
+## Engineering Toolkit
 
-## 📊 GitHub Activity
+**Languages**  
+JavaScript · TypeScript · SQL
+
+**Frontend**  
+React · Next.js · Tailwind CSS
+
+**Backend & Data**  
+Node.js · Express.js · REST APIs · PostgreSQL · MongoDB
+
+**AI & Automation**  
+OpenAI API · LLM integrations · Prompt Engineering · Workflow Automation
+
+**Infrastructure & Tools**  
+Git · Docker · Vercel · Supabase
+
+**Interactive Development**  
+Three.js · Browser Games · Progressive Web Apps
+
+## Current Interests
+
+- Building reliable AI-powered products and practical LLM integrations.
+- Improving SaaS architecture, authentication, billing, and product security.
+- Exploring interactive 3D experiences and browser-based games.
+- Creating developer tools that make complex systems easier to understand.
+
+## GitHub Activity
 
 <div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=khamalismadie&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats for khamalismadie" width="467" height="195" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khamalismadie&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages for khamalismadie" width="300" height="165" />
-
+  <img src="https://github-readme-stats.vercel.app/api?username=khamalismadie&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub activity statistics" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=khamalismadie&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used programming languages" height="165" />
 </div>
 
----
-
-## 🐍 Contribution Snake
-
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake.svg" />
-  <img src="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake.svg" alt="Animated snake eating khamalismadie's GitHub contribution grid" width="880" height="192" />
-</picture>
-
+  <img src="https://raw.githubusercontent.com/khamalismadie/khamalismadie/main/outputs/github-snake.svg" alt="GitHub contribution activity" width="100%" />
 </div>
 
-Generated daily from my contribution graph by [Platane/snk](https://github.com/Platane/snk).
+## Let's Build Something
 
----
+I'm open to conversations about freelance projects, remote roles, and long-term product collaborations.
 
-## 🤝 Open For
-
-- ✅ MVP development for early-stage SaaS
-- ✅ Production React / Next.js web apps
-- ✅ OpenAI / LLM integrations and automation
-- ✅ Full-time and contract engineering roles
-- ✅ Long-term collaboration with product teams
-
----
-
-## 💼 Professional Status
-
-🟢 **Available for new projects**
-
-Freelance · Full-Time · Remote
-
----
-
-## 📫 Let's Connect
-
-- [Portfolio](https://lakuin.my.id)
-- [Upwork](https://upwork.com/freelancers/ismadie)
-- [GitHub](https://github.com/khamalismadie)
-
-> [!TIP]
-> ### 🚀 Let's build something useful.
-> Tell me what you are building. Email [ismadiepro@gmail.com](mailto:ismadiepro@gmail.com), or message me on [Upwork](https://upwork.com/freelancers/ismadie).
-
----
+- **Portfolio:** [lakuin.my.id](https://lakuin.my.id)
+- **Upwork:** [upwork.com/freelancers/ismadie](https://upwork.com/freelancers/ismadie)
+- **Email:** [ismadiepro@gmail.com](mailto:ismadiepro@gmail.com)
+- **GitHub:** [@khamalismadie](https://github.com/khamalismadie)
 
 <div align="center">
-
-[![Profile Views](https://komarev.com/ghpvc/?username=khamalismadie&label=Profile%20Views&color=9333EA&style=flat-square)](https://github.com/khamalismadie)
-
+  <sub>Thanks for stopping by. Always learning, building, and shipping.</sub>
 </div>
