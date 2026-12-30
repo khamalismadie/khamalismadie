@@ -48,44 +48,41 @@ I'm a full-stack JavaScript developer focused on building useful, maintainable d
 
 A selection of products and tools I've built or worked on. Visit each project for its current implementation and status.
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://lakuin.my.id">Lakuin</a></h3>
-      <p>A product experimentation platform for discovering and sharing digital products. It also serves as my live product and portfolio project.</p>
-      <p><sub>Next.js · TypeScript · Supabase · Product Engineering</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khamalismadie/ideabank">Ideabank</a></h3>
-      <p>An open-source, mindmap-powered idea workspace designed to help people capture, connect, and develop ideas with AI assistance.</p>
-      <p><sub>Next.js · React · TypeScript · PostgreSQL</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/khamalismadie/Component-atlas">Component Atlas</a></h3>
-      <p>An interactive way to explore React codebases, including component relationships, re-render hotspots, and bundle-size insights.</p>
-      <p><sub>React · TypeScript · Developer Tools</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://mrmoody.vercel.app/">MrMoody</a></h3>
-      <p>A browser-based 3D platform game with seeded levels, multiple worlds, weather modes, collectibles, and installable PWA support.</p>
-      <p><sub>Three.js · JavaScript · PWA · Game Development</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://clawhub.ai/khamalismadie/skills/copyku">Copyku AI</a></h3>
-      <p>An Indonesian-language AI copywriting assistant for creating persuasive, conversion-oriented marketing content.</p>
-      <p><sub>OpenAI API · Prompt Engineering · AI Applications</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://clawhub.ai/khamalismadie/skills/promptkit">PromptKit</a></h3>
-      <p>A prompting skill that selects and applies structured frameworks to help produce clearer, more consistent AI prompts.</p>
-      <p><sub>Prompt Engineering · AI Workflows · Multilingual</sub></p>
-    </td>
-  </tr>
-</table>
+### [Lakuin](https://lakuin.my.id)
+
+A product experimentation platform for discovering and sharing digital products. It also serves as my live product and portfolio project.
+
+<sub>Next.js · TypeScript · Supabase · Product Engineering</sub>
+
+### [Ideabank](https://github.com/khamalismadie/ideabank)
+
+An open-source, mindmap-powered idea workspace designed to help people capture, connect, and develop ideas with AI assistance.
+
+<sub>Next.js · React · TypeScript · PostgreSQL</sub>
+
+### [Component Atlas](https://github.com/khamalismadie/Component-atlas)
+
+An interactive way to explore React codebases, including component relationships, re-render hotspots, and bundle-size insights.
+
+<sub>React · TypeScript · Developer Tools</sub>
+
+### [MrMoody](https://mrmoody.vercel.app/)
+
+A browser-based 3D platform game with seeded levels, multiple worlds, weather modes, collectibles, and installable PWA support.
+
+<sub>Three.js · JavaScript · PWA · Game Development</sub>
+
+### [Copyku AI](https://clawhub.ai/khamalismadie/skills/copyku)
+
+An Indonesian-language AI copywriting assistant for creating persuasive, conversion-oriented marketing content.
+
+<sub>OpenAI API · Prompt Engineering · AI Applications</sub>
+
+### [PromptKit](https://clawhub.ai/khamalismadie/skills/promptkit)
+
+A prompting skill that selects and applies structured frameworks to help produce clearer, more consistent AI prompts.
+
+<sub>Prompt Engineering · AI Workflows · Multilingual</sub>
 
 ## Engineering Toolkit
 
